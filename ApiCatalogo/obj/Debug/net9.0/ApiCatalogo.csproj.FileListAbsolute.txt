@@ -122,7 +122,6 @@ C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\obj\Debug\net9.0\staticwebassets
 C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\obj\Debug\net9.0\staticwebassets.development.json
 C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\obj\Debug\net9.0\staticwebassets.build.endpoints.json
 C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\obj\Debug\net9.0\swae.build.ex.cache
-C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
 C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\obj\Debug\net9.0\ApiCatal.B2456931.Up2Date
 C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\obj\Debug\net9.0\ApiCatalogo.dll
 C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\obj\Debug\net9.0\refint\ApiCatalogo.dll
@@ -131,3 +130,4 @@ C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\obj\Debug\net9.0\ApiCatalogo.gen
 C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\obj\Debug\net9.0\ref\ApiCatalogo.dll
 C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\bin\Debug\net9.0\MySqlConnector.dll
 C:\Projetos\CursoWebApi\ApiCatalogo\ApiCatalogo\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Projetos\CursoWebApi\ApiCatalogo\apiCatalogo\obj\Debug\net9.0\ApiCatalogo.sourcelink.json

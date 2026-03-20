@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Projetos\\CursoWebApi\\ApiCatalogo\\ApiCatalogo\\ApiCatalogo.csproj": {}
+    "C:\\Projetos\\CursoWebApi\\ApiCatalogo\\apiCatalogo\\ApiCatalogo.csproj": {}
   },
   "projects": {
-    "C:\\Projetos\\CursoWebApi\\ApiCatalogo\\ApiCatalogo\\ApiCatalogo.csproj": {
+    "C:\\Projetos\\CursoWebApi\\ApiCatalogo\\apiCatalogo\\ApiCatalogo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Projetos\\CursoWebApi\\ApiCatalogo\\ApiCatalogo\\ApiCatalogo.csproj",
+        "projectUniqueName": "C:\\Projetos\\CursoWebApi\\ApiCatalogo\\apiCatalogo\\ApiCatalogo.csproj",
         "projectName": "ApiCatalogo",
-        "projectPath": "C:\\Projetos\\CursoWebApi\\ApiCatalogo\\ApiCatalogo\\ApiCatalogo.csproj",
+        "projectPath": "C:\\Projetos\\CursoWebApi\\ApiCatalogo\\apiCatalogo\\ApiCatalogo.csproj",
         "packagesPath": "C:\\Users\\lucas.ody\\.nuget\\packages\\",
-        "outputPath": "C:\\Projetos\\CursoWebApi\\ApiCatalogo\\ApiCatalogo\\obj\\",
+        "outputPath": "C:\\Projetos\\CursoWebApi\\ApiCatalogo\\apiCatalogo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

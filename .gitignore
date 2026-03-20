@@ -1,0 +1,9 @@
+# Configurações do Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Pastas de compilação e publicação (Build/Publish)
+bin/
+obj/
